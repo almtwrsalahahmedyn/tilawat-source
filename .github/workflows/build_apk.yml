@@ -3,8 +3,6 @@ name: Build and Release Tilawat APK
 on:
   push:
     branches: [ "master", "main" ]
-    tags:
-      - 'v*'
 
 jobs:
   build:
@@ -23,27 +21,21 @@ jobs:
           cache: 'gradle'
 
       - name: Make Gradlew Executable
-        run: chmod +x project/gradlew
+        run: chmod +x gradlew
+        working-directory: ./project
 
-      - name: Build Universal Release APK
+      - name: Build Release APK
         working-directory: ./project
         run: ./gradlew assembleRelease --no-daemon
 
-      - name: Sign APK (Debug/Release fallback or assemble)
-        run: |
-          echo "Build completed successfully."
-
       - name: Create GitHub Release and Upload APK
         uses: softprops/action-gh-release@v1
-        if: startsWith(github.ref, 'refs/tags/') || github.ref == 'refs/heads/master' || github.ref == 'refs/heads/main'
         with:
           tag_name: v2.0.0-${{ github.run_number }}
           name: "Tilawat v2.0.0 Release (Auto-Built)"
           body: |
-            السلام عليكم! هذه نسخة APK تلقائية جديدة تم بناؤها عبر سيرفرات GitHub Actions السحابية وتدعم جميع الأجهزة.
-            - تم تجميع السورس كود والصوتيات بنجاح.
+            السلام عليكم! هذه نسخة APK تلقائية جديدة تم بناؤها عبر سيرفرات GitHub Actions السحابية.
           files: |
-            project/app/build/outputs/apk/release/app-release-unsigned.apk
-            project/app/build/outputs/apk/release/
+            project/app/build/outputs/apk/release/*.apk
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
