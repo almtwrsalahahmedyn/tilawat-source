@@ -1,0 +1,11 @@
+-keepclassmembers class **.R$* { public static <fields>; }
+-keep class androidx.appcompat.** { *; }
+-keep class androidx.media.** { *; }
+-keep class androidx.localbroadcastmanager.** { *; }
+-keep class com.example.tilawat.** { *; }
+-keepclassmembers class * { public <init>(android.content.Context, android.util.AttributeSet); }
+-keep class android.support.v4.media.** { *; }
+-assumenosideeffects class android.util.Log { public static *** d(...); public static *** v(...); public static *** i(...); }
+-optimizationpasses 5
+-allowaccessmodification
+-dontpreverify

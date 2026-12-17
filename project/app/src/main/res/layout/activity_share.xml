@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg_light" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/white" android:elevation="2dp" android:gravity="center_vertical" android:orientation="horizontal" android:padding="14dp">
+        <ImageView android:id="@+id/backBtn" android:layout_width="28dp" android:layout_height="28dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:padding="2dp" android:src="@drawable/ic_arrow_back" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:fontFamily="sans-serif-medium" android:gravity="center" android:text="مشاركة التطبيق" android:textColor="@color/primary" android:textSize="14sp" android:textStyle="bold" />
+        <View android:layout_width="28dp" android:layout_height="28dp" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_horizontal" android:orientation="vertical" android:padding="24dp">
+            <LinearLayout android:layout_width="100dp" android:layout_height="100dp" android:layout_marginTop="20dp" android:background="@drawable/bg_play_btn" android:elevation="4dp" android:gravity="center">
+                <ImageView android:layout_width="50dp" android:layout_height="50dp" android:src="@drawable/ic_share" android:tint="@color/white" />
+            </LinearLayout>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:fontFamily="sans-serif-medium" android:text="شارك بركة القرآن" android:textColor="@color/text_main" android:textSize="20sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:fontFamily="sans-serif" android:gravity="center" android:text="شارك هذا التطبيق مع أحبابك لينالوا الأجر والثواب" android:textColor="@color/text_gray" android:textSize="13sp" />
+            <LinearLayout android:id="@+id/whatsappShare" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32dp" android:background="@drawable/bg_card" android:elevation="2dp" android:gravity="center_vertical" android:orientation="horizontal" android:padding="14dp">
+                <LinearLayout android:layout_width="44dp" android:layout_height="44dp" android:background="@drawable/bg_play_btn" android:gravity="center">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_share" android:tint="@color/white" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:text="مشاركة عبر واتساب" android:textColor="@color/text_main" android:textSize="14sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:fontFamily="sans-serif" android:text="شارك التطبيق مع أصدقائك" android:textColor="@color/text_gray" android:textSize="11sp" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/telegramShare" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_card" android:elevation="2dp" android:gravity="center_vertical" android:orientation="horizontal" android:padding="14dp">
+                <LinearLayout android:layout_width="44dp" android:layout_height="44dp" android:background="@drawable/bg_play_btn" android:gravity="center">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_share" android:tint="@color/white" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:text="مشاركة عبر تليجرام" android:textColor="@color/text_main" android:textSize="14sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:fontFamily="sans-serif" android:text="شارك التطبيق على قنوات تليجرام" android:textColor="@color/text_gray" android:textSize="11sp" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/linkShare" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_card" android:elevation="2dp" android:gravity="center_vertical" android:orientation="horizontal" android:padding="14dp">
+                <LinearLayout android:layout_width="44dp" android:layout_height="44dp" android:background="@drawable/bg_play_btn" android:gravity="center">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_share" android:tint="@color/white" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:text="نسخ رابط التطبيق" android:textColor="@color/text_main" android:textSize="14sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:fontFamily="sans-serif" android:text="انسخ الرابط والصقه في أي مكان" android:textColor="@color/text_gray" android:textSize="11sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

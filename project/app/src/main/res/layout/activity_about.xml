@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg_light" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/white" android:elevation="2dp" android:gravity="center_vertical" android:orientation="horizontal" android:padding="14dp">
+        <ImageView android:id="@+id/backBtn" android:layout_width="28dp" android:layout_height="28dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:padding="2dp" android:src="@drawable/ic_arrow_back" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:fontFamily="sans-serif-medium" android:gravity="center" android:text="عن التطبيق" android:textColor="@color/primary" android:textSize="14sp" android:textStyle="bold" />
+        <View android:layout_width="28dp" android:layout_height="28dp" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:paddingBottom="24dp">
+                <LinearLayout android:layout_width="90dp" android:layout_height="90dp" android:background="@drawable/bg_play_btn" android:elevation="4dp" android:gravity="center">
+                    <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_mosque_large" />
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:fontFamily="sans-serif-medium" android:text="تلاوات" android:textColor="@color/text_main" android:textSize="22sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:fontFamily="sans-serif" android:text="الإصدار 2.0.0" android:textColor="@color/primary" android:textSize="14sp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:fontFamily="sans-serif" android:text="تطبيق لتلاوات القرآن الكريم" android:textColor="@color/text_gray" android:textSize="13sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card" android:elevation="2dp" android:orientation="vertical" android:padding="18dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:text="معلومات عن التطبيق" android:textColor="@color/primary" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:fontFamily="sans-serif" android:lineSpacingExtra="4dp" android:text="تطبيق تلاوات هو تطبيق مجاني يهدف إلى تسهيل الاستماع إلى تلاوات القرآن الكريم بأصوات القراء." android:textColor="#555555" android:textSize="13sp" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:fontFamily="sans-serif" android:lineSpacingExtra="4dp" android:text="يحتوي التطبيق على مجموعة مميزة من التلاوات المختارة بعناية لتوفير تجربة استماع مريحة ومفيدة." android:textColor="#555555" android:textSize="13sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="@drawable/bg_card" android:elevation="2dp" android:orientation="vertical" android:padding="18dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:text="المميزات" android:textColor="@color/primary" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:fontFamily="sans-serif" android:lineSpacingExtra="6dp" android:text="• تلاوات لأفضل القراء&#10;• أصوات مريحة وهادئة&#10;• إمكانية إضافة التلاوات للمفضلة&#10;• تتبع التلاوات المستمع إليها مؤخراً&#10;• واجهة مستخدم بسيطة وسهلة" android:textColor="#555555" android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
